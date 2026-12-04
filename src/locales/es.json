@@ -2,9 +2,9 @@
   "hero": {
     "available": "Disponible para Trabajar",
     "greeting": "Hola, soy Andoni Barba.",
-    "role": "Ingeniero de Sistemas y Desarrollador Full Stack",
+    "role": "Ingeniero de Sistemas y Desarrollador Backend Node.js & Full Stack",
     "description_1": "",
-    "description_2": " con más de 3 años de experiencia construyendo aplicaciones web, plataformas SaaS multi-tenant, APIs REST e integraciones de pagos en entornos productivos.",
+    "description_2": " con más de 3 años de experiencia construyendo APIs REST, microservicios, plataformas SaaS multi-tenant e integraciones de terceros con Node.js, TypeScript, React y despliegues en Linux con Nginx y Docker.",
     "contact_me": "Contáctame",
     "view_cv": "Ver CV (PDF)"
   },
@@ -64,7 +64,7 @@
           "Tailwind CSS",
           "Wordpress"
         ],
-        "description": "Aplicación web desarrollada inicialmente en React y posteriormente adaptada a WordPress para habilitar la autogestión de contenidos por parte del cliente, preservando el diseño e interfaz originales. El código fuente de la versión en React es público en GitHub.",
+        "description": "Aplicación web desarrollada inicialmente en React y posteriormente adaptada a WordPress para habilitar la autogestión de contenidos por parte del cliente, preservando el diseño e interfaz originales.",
         "code_url": "",
         "preview_url": "https://deibybarber.com/"
       }
@@ -74,39 +74,32 @@
     "title": "Experiencia Profesional",
     "jobs": [
       {
-        "id": "5",
-        "job": "Desarrollador Web Full Stack y Soporte Técnico",
-        "company": "TiluPay · Remoto",
-        "time": "ene. 2025 - actualidad",
-        "description": "Desarrollo evolutivo y mantenimiento de aplicaciones web en producción utilizando React, Node.js y Ruby on Rails. Diagnóstico y resolución remota de incidencias técnicas sobre flujos transaccionales trabajando con GitLab."
-      },
-      {
         "id": "4",
-        "job": "Docente de Ingeniería de Sistemas Informáticos",
-        "company": "Universidad del Valle (Univalle) · Presencial",
-        "time": "feb. 2026 - jun. 2026",
-        "description": "Docente titular de la asignatura Administración de Sistemas Operativos, impartiendo formación práctica en administración de servidores Linux, permisos, procesos, redes y scripting en terminal."
+        "job": "Desarrollador Full Stack (Backend & Integraciones)",
+        "company": "TiluPay · Remoto (Tiempo Parcial)",
+        "time": "ene. 2025 - actualidad",
+        "description": "Desarrollo y mantenimiento de módulos backend y frontend en aplicaciones web transaccionales utilizando Node.js, Ruby on Rails y React. Diagnóstico de errores en producción, trazabilidad de peticiones en flujos de pago y gestión de despliegues continuos con GitLab."
       },
       {
         "id": "3",
-        "job": "Desarrollador de Sistemas Informáticos (Técnico II → Analista II → Analista I)",
-        "company": "Gobierno Autónomo Departamental del Beni · Presencial",
-        "time": "sep. 2023 - abr. 2026",
-        "description": "Promovido internamente en dos ocasiones con reconocimiento institucional. Desarrollo Full Stack con Python (Django), PHP (Laravel), Node.js y React; administración de bases de datos PostgreSQL y MySQL; gestión de servidores Linux y despliegues en contenedores con Docker y Coolify."
+        "job": "Desarrollador Backend & Full Stack",
+        "company": "TroyaPay S.R.L. · Remoto (Consultoría / Contrato por Proyecto)",
+        "time": "ene. 2025 - ene. 2026",
+        "description": "Desarrollo de un microservicio en Node.js integrado con la API del Banco BCP para cobros dinámicos por QR desde sandbox hasta producción. Implementación de mensajería y notificaciones automatizadas con WhatsApp Business API (WABA) y servicios web con Node.js, Ruby on Rails y React."
       },
       {
         "id": "2",
-        "job": "Desarrollador Web Full Stack",
-        "company": "TroyaPay S.R.L. (TROYA SRL) · Remoto",
-        "time": "ene. 2025 - ene. 2026",
-        "description": "Desarrollo de soluciones web para fintech y automatizaciones integrando React, Ruby on Rails, Node.js, pagos QR bancarios (API Banco BCP) y la API oficial de WhatsApp Business (WABA)."
+        "job": "Desarrollador de Sistemas Informáticos (Técnico II → Analista II → Analista I)",
+        "company": "Gobierno Autónomo Departamental del Beni · Tiempo Completo",
+        "time": "sep. 2023 - abr. 2026",
+        "description": "Ascendido internamente en dos ocasiones con memorándum de reconocimiento institucional. Desarrollo Full Stack con Node.js, Python (Django), PHP (Laravel) y React; modelado y administración de bases de datos PostgreSQL y MySQL; configuración de servidores Linux y despliegues en contenedores con Docker y Coolify."
       },
       {
         "id": "1",
-        "job": "Desarrollador de Software Independiente",
-        "company": "Autónomo",
-        "time": "2022 - 2023",
-        "description": "Desarrollo de sitios web responsivos (HTML, CSS, JavaScript, WordPress) y aplicaciones de escritorio utilizando C# y .NET."
+        "job": "Docente de Ingeniería de Sistemas (Sistemas Operativos)",
+        "company": "Universidad del Valle (Univalle) · Tiempo Parcial / Hora Cátedra",
+        "time": "feb. 2026 - jun. 2026",
+        "description": "Docente titular encargado de impartir administración práctica de servidores Linux, permisos, procesos, redes y automatización en consola."
       }
     ]
   },
@@ -114,41 +107,29 @@
     "title": "Habilidades Técnicas",
     "groups": [
       {
-        "category": "Frontend",
-        "items": [
-          "React",
-          "TypeScript",
-          "JavaScript (ES6+)",
-          "Tailwind CSS",
-          "React Query",
-          "Zustand",
-          "PWA",
-          "HTML5 / CSS3"
-        ]
-      },
-      {
-        "category": "Backend y Arquitectura",
+        "category": "Backend Principal y Arquitectura",
         "items": [
           "Node.js",
+          "TypeScript",
           "Express",
           "Prisma ORM",
+          "Zod",
+          "REST APIs & Microservicios",
           "Clean Architecture",
-          "SaaS Multi-Tenant",
-          "Python / Django",
-          "Ruby on Rails",
-          "PHP / Laravel"
+          "SaaS Multi-Tenant"
         ]
       },
       {
-        "category": "Bases de Datos y DevOps",
+        "category": "Bases de Datos e Infraestructura",
         "items": [
           "PostgreSQL",
           "MySQL",
-          "SQLite",
           "Linux Server Admin",
+          "Nginx (Proxy inverso)",
           "Docker",
           "Coolify",
-          "Git / GitHub / GitLab"
+          "CI/CD (GitHub & Vercel)",
+          "GitLab"
         ]
       },
       {
@@ -156,10 +137,24 @@
         "items": [
           "JWT & Google OAuth 2.0",
           "RBAC Granular",
-          "API Pagos QR (BCP)",
-          "WhatsApp Business API",
+          "Helmet",
+          "API Pagos QR (Banco BCP)",
+          "WhatsApp Business API (WABA)",
           "Resend",
           "AWS S3 / Cloudflare R2"
+        ]
+      },
+      {
+        "category": "Frontend y Otros Stacks en Producción",
+        "items": [
+          "React",
+          "Tailwind CSS",
+          "React Query",
+          "Zustand",
+          "PWA",
+          "Python (Django / DRF)",
+          "Ruby on Rails",
+          "PHP (Laravel)"
         ]
       }
     ]
@@ -200,7 +195,7 @@
     ],
     "languages": [
       "Español: Nativo",
-      "Inglés: A2–B1 (Lectura técnica fluida; conversación básica-intermedia en práctica activa)"
+      "Inglés: B1 (Lectura y documentación técnica fluida; conversación intermedia)"
     ]
   }
 }
