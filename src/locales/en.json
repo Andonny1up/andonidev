@@ -24,7 +24,7 @@
           "MySQL"
         ],
         "description": "Multi-tenant SaaS web platform (PWA) for comprehensive inventory management, product catalogs, suppliers, and weighted-average-cost Kardex tracking. Features granular role-based permissions (RBAC), stock movement and batch tracking, a field price comparator, reporting, audit logs, and a global SuperAdmin console.",
-        "code_url": "",
+        "code_url": "https://github.com/Andonny1up/simpleinventory-backend",
         "preview_url": "https://inventory.codigosimple.dev/"
       },
       {
@@ -40,7 +40,7 @@
           "PostgreSQL"
         ],
         "description": "Personal project. A progressive web application (PWA) designed to help users learn English through interactive audio stories, CEFR learning paths, and progress tracking. Built with a React and TypeScript frontend and a backend fully migrated to Node.js, Express, Prisma, and PostgreSQL following a Clean Architecture–inspired design, integrating Google OAuth sign-in and Resend transactional emails.",
-        "code_url": "",
+        "code_url": "https://github.com/Andonny1up/storylearn-api",
         "preview_url": "https://english.codigosimple.dev/"
       },
       {

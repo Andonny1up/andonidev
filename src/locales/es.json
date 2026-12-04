@@ -24,7 +24,7 @@
           "MySQL"
         ],
         "description": "Plataforma web SaaS multi-tenant (PWA) para la gestión integral de inventarios, catálogo de productos, proveedores y control de Kardex con costo promedio ponderado. Incluye roles y permisos granulares (RBAC), registro de movimientos y lotes, comparador de precios en campo, reportes, auditoría y consola global SuperAdmin.",
-        "code_url": "",
+        "code_url": "https://github.com/Andonny1up/simpleinventory-backend",
         "preview_url": "https://inventory.codigosimple.dev/"
       },
       {
@@ -40,7 +40,7 @@
           "PostgreSQL"
         ],
         "description": "Proyecto personal. Aplicación web progresiva (PWA) orientada al aprendizaje del inglés a través de historias interactivas con audio, rutas por niveles CEFR y seguimiento de progreso. Cuenta con frontend en React y TypeScript y un backend migrado por completo a Node.js con Express, Prisma y PostgreSQL bajo una arquitectura inspirada en Clean Architecture, integrando inicio de sesión con Google y correos transaccionales mediante Resend.",
-        "code_url": "",
+        "code_url": "https://github.com/Andonny1up/storylearn-api",
         "preview_url": "https://english.codigosimple.dev/"
       },
       {
