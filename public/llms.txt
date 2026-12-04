@@ -1,9 +1,9 @@
 # Andoni Barba Noe — Systems Engineer & Full Stack Developer
 
 > Portfolio: https://andoni.codigosimple.dev/
-> Location: Trinidad, Beni, Bolivia (Available for Remote Work)
+> Location: Zihuatanejo, Guerrero, Mexico (Available for Remote Work)
 > Email: andoni1barba@gmail.com
-> LinkedIn: https://www.linkedin.com/in/andoni-barba-noe-894460184/
+> LinkedIn: https://www.linkedin.com/in/andoni-barba-noe/
 > GitHub: https://github.com/Andonny1up
 > Resume (English PDF): https://andoni.codigosimple.dev/CV_Andoni_Barba_EN.pdf
 > Resume (Spanish PDF): https://andoni.codigosimple.dev/CV_Andoni_Barba_ES.pdf
@@ -16,7 +16,7 @@ Systems Engineer (B.S.) and Full Stack Web Developer with 3+ years of profession
 - **Backend & Architecture:** Node.js, Express, Prisma ORM, Clean / Layered Architecture, Multi-Tenant SaaS, Python (Django, Django REST Framework), Ruby on Rails, PHP (Laravel)
 - **Databases:** PostgreSQL, MySQL, SQLite, Relational Modeling, Atomic Transactions
 - **Security & Integrations:** JWT, Google OAuth 2.0, Granular Role-Based Access Control (RBAC), BCP Bank QR Payment API, WhatsApp Business API (WABA), Resend (Transactional Email), AWS S3 / Cloudflare R2
-- **Infrastructure & DevOps:** Linux Server Administration, Docker, Coolify, Git, GitHub, GitLab, Vite
+- **Infrastructure & DevOps:** Linux Server Administration, Nginx (Reverse Proxy), Docker, Coolify, CI/CD with GitHub & Vercel, GitLab
 
 ## Featured Production Projects
 
@@ -49,4 +49,4 @@ Systems Engineer (B.S.) and Full Stack Web Developer with 3+ years of profession
 - **ICPC Regional Finalist:** The International Collegiate Programming Contest — South America/South Finals (2023); 1st Place ICPC Bolivia Preliminary Contest — Trinidad Site (2022); 1st Place UABJB Programming Contest (2023).
 - **Certifications:** Introduction to Software Development (Amazon Fulfillment Technologies & Robotics, 2026); Data Analytics with Pandas (Tecnológico de Monterrey, 2026); Linux Unhatched & Introduction to Cybersecurity (Cisco, 2026); Foundations of Cybersecurity (Google / Coursera, 2024).
 - **Education:** Postgraduate Diploma in Higher Education & University Management (2024) and B.S. in Systems Engineering (2019–2023), Universidad Autónoma del Beni "José Ballivián".
-- **Languages:** Spanish (Native), English (A2–B1: Proficient technical reading & documentation; basic-to-intermediate spoken communication, actively improving).
+- **Languages:** Spanish (Native), English (B1: Proficient technical reading & documentation; intermediate spoken communication).

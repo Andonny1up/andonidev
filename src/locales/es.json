@@ -65,7 +65,7 @@
           "Wordpress"
         ],
         "description": "Aplicación web desarrollada inicialmente en React y posteriormente adaptada a WordPress para habilitar la autogestión de contenidos por parte del cliente, preservando el diseño e interfaz originales. El código fuente de la versión en React es público en GitHub.",
-        "code_url": "https://github.com/Andonny1up/deibybarber",
+        "code_url": "",
         "preview_url": "https://deibybarber.com/"
       }
     ]

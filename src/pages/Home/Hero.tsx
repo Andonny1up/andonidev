@@ -22,7 +22,7 @@ const Hero = () => {
         </div>
         <div className='flex items-center'>
           <a
-            href="https://www.linkedin.com/in/andoni-barba-noe-894460184/"
+            href="https://www.linkedin.com/in/andoni-barba-noe/"
             target="_blank"
             rel="noopener noreferrer"
             className='flex items-center gap-2 bg-emerald-100/80 border border-emerald-300 text-emerald-800 py-1.5 px-3 rounded-full text-sm font-medium dark:bg-emerald-900/30 dark:border-emerald-800 dark:text-emerald-300 transition-colors hover:bg-emerald-200/80 dark:hover:bg-emerald-900/50'
@@ -44,7 +44,7 @@ const Hero = () => {
           {t('hero.description_1')}<span className='text-blue-600 font-semibold dark:text-yellow-400'>{t('hero.role')}</span>{t('hero.description_2')}
         </p>
         <div className='flex items-center gap-4 my-8'>
-          <BtnIcon link="https://www.linkedin.com/in/andoni-barba-noe-894460184/" label="LinkedIn"><FaLinkedin size={24} /></BtnIcon>
+          <BtnIcon link="https://www.linkedin.com/in/andoni-barba-noe/" label="LinkedIn"><FaLinkedin size={24} /></BtnIcon>
           <BtnIcon link="https://github.com/Andonny1up" label="GitHub"><FaGithub size={24} /></BtnIcon>
         </div>
         <div className='flex flex-wrap gap-4'>
