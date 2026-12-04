@@ -22,28 +22,31 @@
       },
       {
         "id": 2,
-        "title": "Sitio web de anuncios clasificados: AnunciosBo",
-        "img": "https://i.imgur.com/yhSAQRS.jpeg",
+        "title": "Plataforma SaaS de inventario: Simple Inventory Platform",
+        "img": "https://i.imgur.com/IMT8j12.png",
         "technologies": [
-          "Wordpress",
-          "Php"
+          "React",
+          "Node",
+          "Express",
+          "MySQL"
         ],
-        "description": "Desarrollo de una plataforma de anuncios clasificados con funcionalidades para publicar y buscar avisos de forma eficiente. El sitio está organizado en categorías, cada una con campos y filtros específicos que facilitan la navegación y mejoran la experiencia del usuario.",
+        "description": "Plataforma web SaaS multi-tenant (PWA) para la gestión integral de inventarios, catálogo de productos, proveedores y control de Kardex. Incluye roles y permisos granulares, registro de movimientos y lotes, comparador de precios en campo, reportes, auditoría y panel global de administración. Desarrollada con React y TypeScript en el frontend, y una API en Node.js, Express, Prisma y MySQL.",
         "code_url": "",
-        "preview_url": "https://anunciosbo.com/"
+        "preview_url": "https://inventory.codigosimple.dev/"
       },
       {
         "id": 3,
-        "title": "Aplicación web para aprendizaje de inglés: Stories English",
-        "img": "https://i.imgur.com/3t29xPV.jpeg",
+        "title": "Aplicación web para aprendizaje de inglés: Simple English",
+        "img": "https://i.imgur.com/JqWDv5v.png",
         "technologies": [
           "React",
-          "Python",
-          "Django"
+          "Node",
+          "Express",
+          "PostgreSQL"
         ],
-        "description": "Proyecto personal. Aplicación web orientada al aprendizaje del inglés a través de historias interactivas. Cuenta con un frontend desarrollado en React y un backend con Django REST Framework. Actualmente opera como MVP con 8 historias disponibles, combinando lectura, comprensión y práctica del idioma en un entorno dinámico.",
+        "description": "Proyecto personal. Aplicación web (PWA) orientada al aprendizaje del inglés a través de historias interactivas con audio, niveles CEFR y seguimiento de progreso. Cuenta con frontend en React y TypeScript, y un backend migrado por completo a Node.js con Express, Prisma y PostgreSQL bajo una arquitectura inspirada en Clean Architecture. Integra inicio de sesión con Google y envío de correos transaccionales mediante Resend.",
         "code_url": "",
-        "preview_url": "https://stories.codigosimple.dev/"
+        "preview_url": "https://english.codigosimple.dev/"
       },
       {
         "id": 4,

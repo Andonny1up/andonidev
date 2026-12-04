@@ -22,28 +22,31 @@
       },
       {
         "id": 2,
-        "title": "Classified Ads Website: AnunciosBo",
-        "img": "https://i.imgur.com/yhSAQRS.jpeg",
+        "title": "SaaS Inventory Platform: Simple Inventory Platform",
+        "img": "https://i.imgur.com/IMT8j12.png",
         "technologies": [
-          "Wordpress",
-          "Php"
+          "React",
+          "Node",
+          "Express",
+          "MySQL"
         ],
-        "description": "Development of a classified ads platform with full functionality for posting and searching listings. The site is organized into categories, each with tailored fields and filters that streamline navigation and enhance the overall user experience.",
+        "description": "Multi-tenant SaaS web platform (PWA) for comprehensive inventory management, product catalogs, suppliers, and Kardex tracking. Features granular role-based permissions, stock movement and batch tracking, a field price comparator, reports, audit logs, and a global admin console. Built with React and TypeScript on the frontend, powered by a Node.js, Express, Prisma, and MySQL API.",
         "code_url": "",
-        "preview_url": "https://anunciosbo.com/"
+        "preview_url": "https://inventory.codigosimple.dev/"
       },
       {
         "id": 3,
-        "title": "English Learning Web App: Stories English",
-        "img": "https://i.imgur.com/3t29xPV.jpeg",
+        "title": "English Learning Web App: Simple English",
+        "img": "https://i.imgur.com/JqWDv5v.png",
         "technologies": [
           "React",
-          "Python",
-          "Django"
+          "Node",
+          "Express",
+          "PostgreSQL"
         ],
-        "description": "Personal project. A web application designed to help users learn English through interactive stories. It features a React frontend and a Django REST Framework backend. Currently running as an MVP with 8 interactive stories, blending reading, comprehension, and language practice in a dynamic environment.",
+        "description": "Personal project. A web application (PWA) designed to help users learn English through interactive audio stories, CEFR levels, and progress tracking. It features a React and TypeScript frontend and a backend fully migrated to Node.js with Express, Prisma, and PostgreSQL following a Clean Architecture–inspired structure. Includes Google sign-in and transactional email delivery via Resend.",
         "code_url": "",
-        "preview_url": "https://stories.codigosimple.dev/"
+        "preview_url": "https://english.codigosimple.dev/"
       },
       {
         "id": 4,
