@@ -2,118 +2,205 @@
   "hero": {
     "available": "Available for Work",
     "greeting": "Hi, I'm Andoni Barba.",
-    "role": "Systems Engineering and Web Developer",
-    "description_1": "Degree in ",
-    "description_2": ", with over 3 years of experience developing websites for all types of businesses.",
+    "role": "Systems Engineer & Full Stack Developer",
+    "description_1": "",
+    "description_2": " with 3+ years of experience building web applications, multi-tenant SaaS platforms, RESTful APIs, and payment integrations in production environments.",
     "contact_me": "Contact me",
-    "view_cv": "View CV"
+    "view_cv": "View CV (PDF)"
   },
   "featured_projects": {
     "title": "Featured Projects",
     "projects": [
       {
         "id": 1,
-        "title": "QR Payment Integration via BCP Bank API",
-        "img": "https://i.imgur.com/eVziGcF.jpeg",
-        "technologies": [
-          "Node"
-        ],
-        "description": "Integration with BCP Bank for QR-based payment processing. A Node.js microservice was developed that receives the payment amount and dynamically generates a QR code ready to be scanned from the user's banking app. The project included thorough testing in the sandbox environment provided by the bank before going live in production."
-      },
-      {
-        "id": 2,
         "title": "SaaS Inventory Platform: Simple Inventory Platform",
         "img": "https://i.imgur.com/IMT8j12.png",
         "technologies": [
           "React",
+          "TypeScript",
           "Node",
           "Express",
+          "Prisma",
           "MySQL"
         ],
-        "description": "Multi-tenant SaaS web platform (PWA) for comprehensive inventory management, product catalogs, suppliers, and Kardex tracking. Features granular role-based permissions, stock movement and batch tracking, a field price comparator, reports, audit logs, and a global admin console. Built with React and TypeScript on the frontend, powered by a Node.js, Express, Prisma, and MySQL API.",
+        "description": "Multi-tenant SaaS web platform (PWA) for comprehensive inventory management, product catalogs, suppliers, and weighted-average-cost Kardex tracking. Features granular role-based permissions (RBAC), stock movement and batch tracking, a field price comparator, reporting, audit logs, and a global SuperAdmin console.",
         "code_url": "",
         "preview_url": "https://inventory.codigosimple.dev/"
       },
       {
-        "id": 3,
+        "id": 2,
         "title": "English Learning Web App: Simple English",
         "img": "https://i.imgur.com/JqWDv5v.png",
         "technologies": [
           "React",
+          "TypeScript",
           "Node",
           "Express",
+          "Prisma",
           "PostgreSQL"
         ],
-        "description": "Personal project. A web application (PWA) designed to help users learn English through interactive audio stories, CEFR levels, and progress tracking. It features a React and TypeScript frontend and a backend fully migrated to Node.js with Express, Prisma, and PostgreSQL following a Clean Architecture–inspired structure. Includes Google sign-in and transactional email delivery via Resend.",
+        "description": "Personal project. A progressive web application (PWA) designed to help users learn English through interactive audio stories, CEFR learning paths, and progress tracking. Built with a React and TypeScript frontend and a backend fully migrated to Node.js, Express, Prisma, and PostgreSQL following a Clean Architecture–inspired design, integrating Google OAuth sign-in and Resend transactional emails.",
         "code_url": "",
         "preview_url": "https://english.codigosimple.dev/"
       },
       {
+        "id": 3,
+        "title": "QR Payment Microservice via BCP Bank API",
+        "img": "https://i.imgur.com/eVziGcF.jpeg",
+        "technologies": [
+          "Node",
+          "Express"
+        ],
+        "description": "Financial API integration with BCP Bank for dynamic QR-based payment processing. Engineered a Node.js microservice that processes billing amounts and generates interoperable QR codes ready to scan from mobile banking apps, completing full bank sandbox certification through production deployment.",
+        "code_url": "",
+        "preview_url": ""
+      },
+      {
         "id": 4,
-        "title": "Barbershop Website: DeibyBarber.com",
+        "title": "Commercial Website & CMS Migration: DeibyBarber.com",
         "img": "https://i.imgur.com/qKkTtrl.jpeg",
         "technologies": [
           "React",
+          "Tailwind CSS",
           "Wordpress"
         ],
-        "description": "Website initially built with React and later migrated to WordPress so the client could manage it independently through a CMS. The migration preserved the original design and functionality. The React source code is publicly available on GitHub.",
-        "code_url": "https://github.com/Andonny1up/deibybarber",
+        "description": "Web application initially built with React and later migrated to WordPress so the client could manage content independently through a CMS while preserving the original UI and user experience. The React source code is publicly available on GitHub.",
+        "code_url": "",
         "preview_url": "https://deibybarber.com/"
       }
     ]
   },
   "experience": {
-    "title": "Work Experience",
+    "title": "Professional Experience",
     "jobs": [
       {
-        "id": "7",
-        "job": "Full Stack Web Developer & Technical Support",
-        "company": "Tilupay. - Remote",
-        "time": "Jan 2025 - Present",
-        "description": "Development and maintenance of web applications using React, Ruby on Rails, and Node.js, along with providing remote technical support."
-      },
-      {
-        "id": "6",
-        "job": "IT Systems Engineering Professor",
-        "company": "Universidad del Valle (BO) - On-site",
-        "time": "Feb 2026 - Jun 2026",
-        "description": "Professor for the Operating Systems Administration course."
-      },
-      {
         "id": "5",
-        "job": "Analyst I - IT Systems Developer",
-        "company": "GAB Beni - On-site",
-        "time": "Jan 2025 - Apr 2026",
-        "description": "Full Stack development with Django, Laravel, Node.js, and React. Management of MySQL and PostgreSQL databases. Administration and deployment on Linux servers using Docker and Coolify."
+        "job": "Full Stack Web Developer & Technical Support",
+        "company": "TiluPay · Remote",
+        "time": "Jan 2025 - Present",
+        "description": "Develop and maintain production web applications using React, Node.js, and Ruby on Rails. Diagnose and resolve remote technical incidents across transactional workflows using GitLab."
       },
       {
         "id": "4",
-        "job": "Full Stack Web Developer",
-        "company": "TROYA SRL. - Remote",
-        "time": "Jan 2025 - Jan 2026",
-        "description": "Development of web solutions and automations integrating React, Ruby on Rails, Node.js, and the WhatsApp Business API (WABA)."
+        "job": "IT Systems Engineering Lecturer",
+        "company": "Universidad del Valle (Univalle) · On-site",
+        "time": "Feb 2026 - Jun 2026",
+        "description": "Lead lecturer for the Operating Systems Administration course, delivering hands-on training in Linux server administration, permissions, process management, networking, and shell scripting."
       },
       {
         "id": "3",
-        "job": "Analyst II - IT Systems Developer",
-        "company": "GAB Beni - On-site",
-        "time": "Jan 2024 - Dec 2024",
-        "description": "Full Stack development implementing solutions with Django and Laravel. Design and administration of relational databases (MySQL, PostgreSQL), and Linux server management."
+        "job": "IT Systems Developer (Technician II → Analyst II → Analyst I)",
+        "company": "Autonomous Departmental Government of Beni · On-site",
+        "time": "Sep 2023 - Apr 2026",
+        "description": "Promoted twice internally with official commendation. Full Stack development with Python (Django), PHP (Laravel), Node.js, and React; PostgreSQL and MySQL database administration; Linux server management and containerized deployments using Docker and Coolify."
       },
       {
         "id": "2",
-        "job": "Technician II - Software Developer",
-        "company": "GAB Beni - On-site",
-        "time": "Sep 2023 - Dec 2023",
-        "description": "Application development with Python and Django, along with maintenance and optimization of PHP and MySQL-based websites."
+        "job": "Full Stack Web Developer",
+        "company": "TroyaPay S.R.L. (TROYA SRL) · Remote",
+        "time": "Jan 2025 - Jan 2026",
+        "description": "Developed fintech web solutions and workflow automations integrating React, Ruby on Rails, Node.js, bank QR payment APIs (BCP Bank), and the official WhatsApp Business API (WABA)."
       },
       {
         "id": "1",
         "job": "Freelance Software Developer",
         "company": "Self-employed",
         "time": "2022 - 2023",
-        "description": "Frontend development of static websites (HTML, CSS, JavaScript) and WordPress management. Creation of desktop applications using C#."
+        "description": "Frontend development of responsive websites (HTML, CSS, JavaScript, WordPress) and cross-platform desktop applications using C# and .NET."
       }
+    ]
+  },
+  "skills_section": {
+    "title": "Technical Skills",
+    "groups": [
+      {
+        "category": "Frontend",
+        "items": [
+          "React",
+          "TypeScript",
+          "JavaScript (ES6+)",
+          "Tailwind CSS",
+          "React Query",
+          "Zustand",
+          "PWA",
+          "HTML5 / CSS3"
+        ]
+      },
+      {
+        "category": "Backend & Architecture",
+        "items": [
+          "Node.js",
+          "Express",
+          "Prisma ORM",
+          "Clean Architecture",
+          "Multi-Tenant SaaS",
+          "Python / Django",
+          "Ruby on Rails",
+          "PHP / Laravel"
+        ]
+      },
+      {
+        "category": "Databases & DevOps",
+        "items": [
+          "PostgreSQL",
+          "MySQL",
+          "SQLite",
+          "Linux Server Admin",
+          "Docker",
+          "Coolify",
+          "Git / GitHub / GitLab"
+        ]
+      },
+      {
+        "category": "Security & Integrations",
+        "items": [
+          "JWT & Google OAuth 2.0",
+          "Granular RBAC",
+          "Bank QR Payment API (BCP)",
+          "WhatsApp Business API",
+          "Resend",
+          "AWS S3 / Cloudflare R2"
+        ]
+      }
+    ]
+  },
+  "education_section": {
+    "title": "Education",
+    "highlights_title": "Achievements & Certifications",
+    "languages_title": "Languages",
+    "items": [
+      {
+        "degree": "Postgraduate Diploma in Higher Education & University Management",
+        "institution": "Universidad Autónoma del Beni \"José Ballivián\"",
+        "period": "2024"
+      },
+      {
+        "degree": "B.S. in Systems Engineering",
+        "institution": "Universidad Autónoma del Beni \"José Ballivián\"",
+        "period": "2019 – 2023"
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Regional Finalist — The ICPC South America/South Finals (2023)",
+        "detail": "International Collegiate Programming Contest · 1st Place Trinidad Site Preliminary (2022) & 1st Place UABJB (2023)."
+      },
+      {
+        "title": "Introduction to Software Development",
+        "detail": "Amazon Fulfillment Technologies & Robotics (2026)"
+      },
+      {
+        "title": "Data Analytics with Pandas",
+        "detail": "Tecnológico de Monterrey (2026)"
+      },
+      {
+        "title": "Linux Unhatched & Cybersecurity",
+        "detail": "Cisco Networking Academy (2026) · Google Cybersecurity Foundations (2024)"
+      }
+    ],
+    "languages": [
+      "Spanish: Native",
+      "English: A2–B1 (Proficient technical reading & documentation; basic-to-intermediate spoken communication, actively improving)"
     ]
   }
 }

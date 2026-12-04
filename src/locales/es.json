@@ -2,118 +2,205 @@
   "hero": {
     "available": "Disponible para Trabajar",
     "greeting": "Hola, soy Andoni Barba.",
-    "role": "Ingeniería de Sistemas y Desarrollador Web",
-    "description_1": "Licenciado en ",
-    "description_2": ", con más de 3 años de experiencia desarrollando páginas web para todo tipo de negocio.",
+    "role": "Ingeniero de Sistemas y Desarrollador Full Stack",
+    "description_1": "",
+    "description_2": " con más de 3 años de experiencia construyendo aplicaciones web, plataformas SaaS multi-tenant, APIs REST e integraciones de pagos en entornos productivos.",
     "contact_me": "Contáctame",
-    "view_cv": "Ver CV"
+    "view_cv": "Ver CV (PDF)"
   },
   "featured_projects": {
     "title": "Proyectos Destacados",
     "projects": [
       {
         "id": 1,
-        "title": "Integración de pagos mediante QR vía API del Banco BCP",
-        "img": "https://i.imgur.com/eVziGcF.jpeg",
-        "technologies": [
-          "Node"
-        ],
-        "description": "Integración con el Banco BCP para la generación de pagos mediante código QR. Se desarrolló un microservicio en Node.js que recibe el monto a cobrar y devuelve dinámicamente un código QR listo para ser escaneado desde la aplicación bancaria del usuario. El proceso incluyó pruebas exhaustivas en el entorno sandbox habilitado por el banco antes de su paso a producción."
-      },
-      {
-        "id": 2,
         "title": "Plataforma SaaS de inventario: Simple Inventory Platform",
         "img": "https://i.imgur.com/IMT8j12.png",
         "technologies": [
           "React",
+          "TypeScript",
           "Node",
           "Express",
+          "Prisma",
           "MySQL"
         ],
-        "description": "Plataforma web SaaS multi-tenant (PWA) para la gestión integral de inventarios, catálogo de productos, proveedores y control de Kardex. Incluye roles y permisos granulares, registro de movimientos y lotes, comparador de precios en campo, reportes, auditoría y panel global de administración. Desarrollada con React y TypeScript en el frontend, y una API en Node.js, Express, Prisma y MySQL.",
+        "description": "Plataforma web SaaS multi-tenant (PWA) para la gestión integral de inventarios, catálogo de productos, proveedores y control de Kardex con costo promedio ponderado. Incluye roles y permisos granulares (RBAC), registro de movimientos y lotes, comparador de precios en campo, reportes, auditoría y consola global SuperAdmin.",
         "code_url": "",
         "preview_url": "https://inventory.codigosimple.dev/"
       },
       {
-        "id": 3,
+        "id": 2,
         "title": "Aplicación web para aprendizaje de inglés: Simple English",
         "img": "https://i.imgur.com/JqWDv5v.png",
         "technologies": [
           "React",
+          "TypeScript",
           "Node",
           "Express",
+          "Prisma",
           "PostgreSQL"
         ],
-        "description": "Proyecto personal. Aplicación web (PWA) orientada al aprendizaje del inglés a través de historias interactivas con audio, niveles CEFR y seguimiento de progreso. Cuenta con frontend en React y TypeScript, y un backend migrado por completo a Node.js con Express, Prisma y PostgreSQL bajo una arquitectura inspirada en Clean Architecture. Integra inicio de sesión con Google y envío de correos transaccionales mediante Resend.",
+        "description": "Proyecto personal. Aplicación web progresiva (PWA) orientada al aprendizaje del inglés a través de historias interactivas con audio, rutas por niveles CEFR y seguimiento de progreso. Cuenta con frontend en React y TypeScript y un backend migrado por completo a Node.js con Express, Prisma y PostgreSQL bajo una arquitectura inspirada en Clean Architecture, integrando inicio de sesión con Google y correos transaccionales mediante Resend.",
         "code_url": "",
         "preview_url": "https://english.codigosimple.dev/"
       },
       {
+        "id": 3,
+        "title": "Microservicio de pagos QR vía API del Banco BCP",
+        "img": "https://i.imgur.com/eVziGcF.jpeg",
+        "technologies": [
+          "Node",
+          "Express"
+        ],
+        "description": "Integración financiera con el Banco BCP para el cobro dinámico mediante códigos QR. Se diseñó y desarrolló un microservicio en Node.js que procesa montos de cobro y genera códigos QR interoperables listos para escanear desde banca móvil, superando el ciclo completo de validación en sandbox bancario hasta su salida a producción.",
+        "code_url": "",
+        "preview_url": ""
+      },
+      {
         "id": 4,
-        "title": "Sitio web para barbería: DeibyBarber.com",
+        "title": "Sitio web comercial y migración CMS: DeibyBarber.com",
         "img": "https://i.imgur.com/qKkTtrl.jpeg",
         "technologies": [
           "React",
+          "Tailwind CSS",
           "Wordpress"
         ],
-        "description": "Sitio web desarrollado inicialmente en React y posteriormente migrado a WordPress para que el cliente pudiera gestionarlo de forma autónoma a través de un CMS. La migración preservó el diseño y la funcionalidad del sitio original. El código fuente de la versión en React está disponible públicamente en GitHub.",
+        "description": "Aplicación web desarrollada inicialmente en React y posteriormente adaptada a WordPress para habilitar la autogestión de contenidos por parte del cliente, preservando el diseño e interfaz originales. El código fuente de la versión en React es público en GitHub.",
         "code_url": "https://github.com/Andonny1up/deibybarber",
         "preview_url": "https://deibybarber.com/"
       }
     ]
   },
   "experience": {
-    "title": "Experiencia laboral",
+    "title": "Experiencia Profesional",
     "jobs": [
       {
-        "id": "7",
-        "job": "Desarrollador Web Full Stack y Soporte Técnico",
-        "company": "Tilupay. - En remoto",
-        "time": "ene. 2025 - actualidad",
-        "description": "Desarrollo y mantenimiento de aplicaciones web utilizando React, Ruby on Rails y Node.js, además de brindar soporte técnico remoto a clientes."
-      },
-      {
-        "id": "6",
-        "job": "Docente de Ingeniería de Sistemas Informáticos",
-        "company": "Universidad del Valle (BO) - Presencial",
-        "time": "feb. 2026 - Jun. 2026",
-        "description": "Docente titular de la asignatura Administración de Sistemas Operativos."
-      },
-      {
         "id": "5",
-        "job": "Analista I - Desarrollador de Sistemas Informáticos",
-        "company": "GAB Beni - Presencial",
-        "time": "ene. 2025 - abr. 2026",
-        "description": "Desarrollo Full Stack con Django, Laravel, Node.js y React. Gestión de bases de datos MySQL y PostgreSQL. Administración y despliegue en servidores Linux utilizando Docker y Coolify."
+        "job": "Desarrollador Web Full Stack y Soporte Técnico",
+        "company": "TiluPay · Remoto",
+        "time": "ene. 2025 - actualidad",
+        "description": "Desarrollo evolutivo y mantenimiento de aplicaciones web en producción utilizando React, Node.js y Ruby on Rails. Diagnóstico y resolución remota de incidencias técnicas sobre flujos transaccionales trabajando con GitLab."
       },
       {
         "id": "4",
-        "job": "Desarrollador Web Full Stack",
-        "company": "TROYA SRL. - En remoto",
-        "time": "ene. 2025 - ene. 2026",
-        "description": "Desarrollo de soluciones web y automatizaciones integrando React, Ruby on Rails, Node.js y la API de WhatsApp Business (WABA)."
+        "job": "Docente de Ingeniería de Sistemas Informáticos",
+        "company": "Universidad del Valle (Univalle) · Presencial",
+        "time": "feb. 2026 - jun. 2026",
+        "description": "Docente titular de la asignatura Administración de Sistemas Operativos, impartiendo formación práctica en administración de servidores Linux, permisos, procesos, redes y scripting en terminal."
       },
       {
         "id": "3",
-        "job": "Analista II - Desarrollador de Sistemas Informáticos",
-        "company": "GAB Beni - Presencial",
-        "time": "ene. 2024 - dic. 2024",
-        "description": "Desarrollo Full Stack implementando soluciones con Django y Laravel. Diseño y administración de bases de datos relacionales (MySQL, PostgreSQL) y gestión de servidores Linux."
+        "job": "Desarrollador de Sistemas Informáticos (Técnico II → Analista II → Analista I)",
+        "company": "Gobierno Autónomo Departamental del Beni · Presencial",
+        "time": "sep. 2023 - abr. 2026",
+        "description": "Promovido internamente en dos ocasiones con reconocimiento institucional. Desarrollo Full Stack con Python (Django), PHP (Laravel), Node.js y React; administración de bases de datos PostgreSQL y MySQL; gestión de servidores Linux y despliegues en contenedores con Docker y Coolify."
       },
       {
         "id": "2",
-        "job": "Técnico II - Desarrollador de Software",
-        "company": "GAB Beni - Presencial",
-        "time": "sep. 2023 - dic. 2023",
-        "description": "Desarrollo de aplicaciones con Python y Django, además de mantenimiento y optimización de sitios web basados en PHP y MySQL."
+        "job": "Desarrollador Web Full Stack",
+        "company": "TroyaPay S.R.L. (TROYA SRL) · Remoto",
+        "time": "ene. 2025 - ene. 2026",
+        "description": "Desarrollo de soluciones web para fintech y automatizaciones integrando React, Ruby on Rails, Node.js, pagos QR bancarios (API Banco BCP) y la API oficial de WhatsApp Business (WABA)."
       },
       {
         "id": "1",
-        "job": "Desarrollador de Software",
+        "job": "Desarrollador de Software Independiente",
         "company": "Autónomo",
         "time": "2022 - 2023",
-        "description": "Desarrollo frontend de páginas web estáticas (HTML, CSS, JavaScript) y gestión de sitios con WordPress. Creación de aplicaciones de escritorio multiplataforma utilizando C#."
+        "description": "Desarrollo de sitios web responsivos (HTML, CSS, JavaScript, WordPress) y aplicaciones de escritorio utilizando C# y .NET."
       }
+    ]
+  },
+  "skills_section": {
+    "title": "Habilidades Técnicas",
+    "groups": [
+      {
+        "category": "Frontend",
+        "items": [
+          "React",
+          "TypeScript",
+          "JavaScript (ES6+)",
+          "Tailwind CSS",
+          "React Query",
+          "Zustand",
+          "PWA",
+          "HTML5 / CSS3"
+        ]
+      },
+      {
+        "category": "Backend y Arquitectura",
+        "items": [
+          "Node.js",
+          "Express",
+          "Prisma ORM",
+          "Clean Architecture",
+          "SaaS Multi-Tenant",
+          "Python / Django",
+          "Ruby on Rails",
+          "PHP / Laravel"
+        ]
+      },
+      {
+        "category": "Bases de Datos y DevOps",
+        "items": [
+          "PostgreSQL",
+          "MySQL",
+          "SQLite",
+          "Linux Server Admin",
+          "Docker",
+          "Coolify",
+          "Git / GitHub / GitLab"
+        ]
+      },
+      {
+        "category": "Seguridad e Integraciones",
+        "items": [
+          "JWT & Google OAuth 2.0",
+          "RBAC Granular",
+          "API Pagos QR (BCP)",
+          "WhatsApp Business API",
+          "Resend",
+          "AWS S3 / Cloudflare R2"
+        ]
+      }
+    ]
+  },
+  "education_section": {
+    "title": "Educación",
+    "highlights_title": "Logros y Certificaciones",
+    "languages_title": "Idiomas",
+    "items": [
+      {
+        "degree": "Diplomado en Educación Superior y Gestión Universitaria",
+        "institution": "Universidad Autónoma del Beni \"José Ballivián\"",
+        "period": "2024"
+      },
+      {
+        "degree": "Licenciatura en Ingeniería de Sistemas",
+        "institution": "Universidad Autónoma del Beni \"José Ballivián\"",
+        "period": "2019 – 2023"
+      }
+    ],
+    "highlights": [
+      {
+        "title": "Finalista Regional — The ICPC South America/South Finals (2023)",
+        "detail": "International Collegiate Programming Contest · 1er Lugar Preliminar Sede Trinidad (2022) y 1er Lugar UABJB (2023)."
+      },
+      {
+        "title": "Introduction to Software Development",
+        "detail": "Amazon Fulfillment Technologies & Robotics (2026)"
+      },
+      {
+        "title": "Analítica de Datos con Pandas",
+        "detail": "Tecnológico de Monterrey (2026)"
+      },
+      {
+        "title": "Linux Unhatched & Ciberseguridad",
+        "detail": "Cisco Networking Academy (2026) · Google Cybersecurity Foundations (2024)"
+      }
+    ],
+    "languages": [
+      "Español: Nativo",
+      "Inglés: A2–B1 (Lectura técnica fluida; conversación básica-intermedia en práctica activa)"
     ]
   }
 }

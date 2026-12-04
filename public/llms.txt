@@ -1,0 +1,52 @@
+# Andoni Barba Noe — Systems Engineer & Full Stack Developer
+
+> Portfolio: https://andoni.codigosimple.dev/
+> Location: Trinidad, Beni, Bolivia (Available for Remote Work)
+> Email: andoni1barba@gmail.com
+> LinkedIn: https://www.linkedin.com/in/andoni-barba-noe-894460184/
+> GitHub: https://github.com/Andonny1up
+> Resume (English PDF): https://andoni.codigosimple.dev/CV_Andoni_Barba_EN.pdf
+> Resume (Spanish PDF): https://andoni.codigosimple.dev/CV_Andoni_Barba_ES.pdf
+
+## Summary
+Systems Engineer (B.S.) and Full Stack Web Developer with 3+ years of professional experience designing, building, and deploying production web applications, multi-tenant SaaS platforms, RESTful APIs, and financial payment integrations. Regional finalist in the International Collegiate Programming Contest (ICPC South America/South Finals) and university lecturer in Operating Systems Administration.
+
+## Technical Skills
+- **Frontend:** React, TypeScript, JavaScript (ES6+), Tailwind CSS, React Query, Zustand, Progressive Web Apps (PWA), HTML5, CSS3
+- **Backend & Architecture:** Node.js, Express, Prisma ORM, Clean / Layered Architecture, Multi-Tenant SaaS, Python (Django, Django REST Framework), Ruby on Rails, PHP (Laravel)
+- **Databases:** PostgreSQL, MySQL, SQLite, Relational Modeling, Atomic Transactions
+- **Security & Integrations:** JWT, Google OAuth 2.0, Granular Role-Based Access Control (RBAC), BCP Bank QR Payment API, WhatsApp Business API (WABA), Resend (Transactional Email), AWS S3 / Cloudflare R2
+- **Infrastructure & DevOps:** Linux Server Administration, Docker, Coolify, Git, GitHub, GitLab, Vite
+
+## Featured Production Projects
+
+### 1. Simple Inventory Platform (Multi-Tenant SaaS)
+- **Live URL:** https://inventory.codigosimple.dev/
+- **Stack:** React, TypeScript, Tailwind CSS, Node.js, Express, Prisma ORM, MySQL (PWA)
+- **Highlights:** Multi-tenant inventory SaaS with logical tenant isolation, weighted-average-cost Kardex management, batch tracking, supplier management, mobile field price comparator, granular RBAC permissions, audit logs, and a global SuperAdmin console.
+
+### 2. Simple English (Interactive Language Learning PWA)
+- **Live URL:** https://english.codigosimple.dev/
+- **Stack:** React, TypeScript, Tailwind CSS, Node.js, Express, Prisma ORM, PostgreSQL (PWA)
+- **Highlights:** Interactive English learning web app featuring audio-synchronized stories, CEFR learning paths, and user progress tracking. Backend fully migrated to Node.js and Express following a Clean Architecture–inspired structure, with Google OAuth 2.0 login, Resend transactional emails, and S3/R2 cloud audio delivery.
+
+### 3. BCP Bank QR Payment Microservice
+- **Stack:** Node.js, Express, REST APIs
+- **Highlights:** Financial microservice integrated with BCP Bank's API to dynamically generate interoperable QR payment codes from billing requests, validated end-to-end in the bank's sandbox environment prior to production release.
+
+### 4. DeibyBarber.com (Commercial Web App & CMS Migration)
+- **Live URL:** https://deibybarber.com/
+- **Source Code:** https://github.com/Andonny1up/deibybarber
+- **Stack:** React, Tailwind CSS, WordPress
+
+## Professional Experience
+- **Full Stack Web Developer & Technical Support — TiluPay** (Jan 2025 – Present | Remote): Developing and maintaining production web applications with React, Node.js, and Ruby on Rails; resolving remote technical incidents across transactional modules using GitLab.
+- **IT Systems Engineering Lecturer — Universidad del Valle (Univalle)** (Feb 2026 – Jun 2026 | Bolivia): Lead lecturer for Operating Systems Administration (Linux servers, permissions, processes, networking, shell scripting).
+- **IT Systems Developer (Technician II → Analyst II → Analyst I) — Autonomous Departmental Government of Beni** (Sep 2023 – Apr 2026 | Bolivia): Promoted twice internally with official commendation. Full Stack development with Django, Laravel, Node.js, and React; PostgreSQL/MySQL administration; Linux server and Docker/Coolify deployments.
+- **Full Stack Web Developer — TroyaPay S.R.L. (TROYA SRL)** (Jan 2025 – Jan 2026 | Remote): Built fintech web applications and automations using React, Ruby on Rails, Node.js, BCP Bank QR payment APIs, and WhatsApp Business API (WABA).
+
+## Competitive Achievements, Certifications & Education
+- **ICPC Regional Finalist:** The International Collegiate Programming Contest — South America/South Finals (2023); 1st Place ICPC Bolivia Preliminary Contest — Trinidad Site (2022); 1st Place UABJB Programming Contest (2023).
+- **Certifications:** Introduction to Software Development (Amazon Fulfillment Technologies & Robotics, 2026); Data Analytics with Pandas (Tecnológico de Monterrey, 2026); Linux Unhatched & Introduction to Cybersecurity (Cisco, 2026); Foundations of Cybersecurity (Google / Coursera, 2024).
+- **Education:** Postgraduate Diploma in Higher Education & University Management (2024) and B.S. in Systems Engineering (2019–2023), Universidad Autónoma del Beni "José Ballivián".
+- **Languages:** Spanish (Native), English (A2–B1: Proficient technical reading & documentation; basic-to-intermediate spoken communication, actively improving).

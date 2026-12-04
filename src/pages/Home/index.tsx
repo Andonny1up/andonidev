@@ -1,6 +1,7 @@
 import Experience from "./Experience"
 import FeaturedProjects from "./FeaturedProjects"
 import Hero from "./Hero"
+import SkillsAndEducation from "./SkillsAndEducation"
 
 const Home = () => {
   return (
@@ -8,6 +9,7 @@ const Home = () => {
       <Hero/>
       <FeaturedProjects/>
       <Experience/>
+      <SkillsAndEducation/>
     </>
   )
 }
